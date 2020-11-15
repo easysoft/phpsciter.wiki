@@ -92,7 +92,7 @@ PHPSciter->loadFile("index.php")
 设置PHPSciter的选项
 
 ```php
-PHPSciter->setOption(PHPSciter::SCITER_SET_SCRIPT_RUNTIME_FEATURES, PHPSciter::ALLOW_FILE_IO | PHPSciter::ALLOW_SOCKET_IO | PHPSciter::ALLOW_EVAL | PHPSciter::ALLOW_SYSINFO)
+PHPSciter->setOption($option, $option_value)
 ```
 
 * **参数**
@@ -100,6 +100,26 @@ PHPSciter->setOption(PHPSciter::SCITER_SET_SCRIPT_RUNTIME_FEATURES, PHPSciter::A
      * **功能**：设置PHPSciter的选项名称
   * **`int $option_value`**
      * **功能**：设置PHPSciter的选项值
+
+
+  * **$option 支持的参数**
+
+参数 | 名称
+---|---
+PHPSCITER_SMOOTH_SCROLL | 滚动条，值：TRUE-启用，值：FALSE-禁用，默认启用
+PHPSCITER_CONNECTION_TIMEOUT | 值：毫秒，http客户端的连接超时
+PHPSCITER_HTTPS_ERROR | value: 0 - drop connection, 1 - use builtin dialog, 2 - accept connection silently
+PHPSCITER_FONT_SMOOTHING | value: 0 - system default, 1 - no smoothing, 2 - std smoothing, 3 - clear type
+PHPSCITER_TRANSPARENT_WINDOW | Windows Aero support, value:
+PHPSCITER_SET_GPU_BLACKLIST | hWnd = NULL,value = LPCBYTE, json - GPU black list, see: gpu-blacklist.json resource.
+PHPSCITER_SET_SCRIPT_RUNTIME_FEATURES |  value - combination of SCRIPT_RUNTIME_FEATURES flags.
+PHPSCITER_SET_GFX_LAYER | hWnd = NULL, value - GFX_LAYER
+PHPSCITER_SET_DEBUG_MODE | hWnd, value - TRUE/FALSE
+PHPSCITER_SET_UX_THEMING | hWnd = NULL, value - BOOL, TRUE - the engine will use "unisex" theme that is common for all platforms. 
+PHPSCITER_ALPHA_WINDOW | hWnd, value - TRUE/FALSE - window uses per pixel alpha (e.g. WS_EX_LAYERED/UpdateLayeredWindow() window)
+PHPSCITER_SET_INIT_SCRIPT |  hWnd - N/A , value LPCSTR - UTF-8 encoded script source to be loaded into each view before any other script execution.
+PHPSCITER_SET_MAIN_WINDOW | hWnd, value - TRUE/FALSE - window is main, will destroy all other dependent windows on close
+PHPSCITER_SET_MAX_HTTP_DATA_LENGTH | hWnd - N/A , value - max request length in megabytes (1024*1024 bytes)
 
 ```
 PHPSCITER_SMOOTH_SCROLL
