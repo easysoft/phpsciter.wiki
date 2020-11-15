@@ -68,6 +68,7 @@ PHPSciter->setWindowFrame(100, 100, 100 + 500 + 1, 100 + 500 + 1)
 ### setWindowTitle
 
 设置PHPSciter的模态对话框的标题
+
 ```php
 PHPSciter->setWindowTitle("hello")
 ```
@@ -75,6 +76,17 @@ PHPSciter->setWindowTitle("hello")
 * **参数**
   * **`int $title`**
      * **功能**：设置模态对话框的标题
+
+### loadFile
+设置PHPSciter的模态对话框的标题
+
+```php
+PHPSciter->loadFile("index.php")
+```
+
+* **参数**
+  * **`int $file`**
+     * **功能**：设置setResourcePath资源路径下要加载的文件名字，即入口文件位置
 
 ```
 PHPSCITER_SMOOTH_SCROLL
