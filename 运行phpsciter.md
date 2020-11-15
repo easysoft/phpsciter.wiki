@@ -129,3 +129,32 @@ PHPSCITER_ALLOW_FILE_IO | 0x00000001
 PHPSCITER_ALLOW_SOCKET_IO | 0x00000002
 PHPSCITER_ALLOW_EVAL | 0x00000004
 PHPSCITER_ALLOW_SYSINFO | 0x00000008
+
+### run
+
+运行Sciter的渲染引擎
+
+```php
+PHPSciter->run($flags)
+```
+
+* **参数**
+  * **`int $flag`**
+     * **功能**：设置sciter的运行标志位
+
+* **$flag 支持的参数**
+
+参数 | 名称
+---|---
+PHPSCITER_SW_CHILD | 仅子窗口有效，如果设置了这个标志位，则忽略其他标志位
+PHPSCITER_SW_TITLEBAR | 顶层窗口有标题栏
+PHPSCITER_SW_RESIZEABLE | 可调整框架的大小
+PHPSCITER_SW_TOOL | 是一个工具窗口
+PHPSCITER_SW_CONTROLS | 具有最小化/最大化按钮
+PHPSCITER_SW_GLASSY | glassy window - supports "Acrylic" on Windows and "Vibrant" on MacOS. 
+PHPSCITER_SW_ALPHA | 透明窗口（例如Windows上的WS_EX_LAYERED）
+PHPSCITER_SW_MAIN | 应用程序的主窗口，将在关闭时终止该应用程序
+PHPSCITER_SW_POPUP | 该窗口被创建为最上面的窗口。
+PHPSCITER_SW_ENABLE_DEBUG | 准备此窗口检查器
+PHPSCITER_SW_OWNS_VM | 具有自己的虚拟机
+
