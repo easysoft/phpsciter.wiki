@@ -88,6 +88,19 @@ PHPSciter->loadFile("index.php")
   * **`int $file`**
      * **功能**：设置setResourcePath资源路径下要加载的文件名字，即入口文件位置
 
+### setOption
+设置PHPSciter的选项
+
+```php
+PHPSciter->setOption(PHPSciter::SCITER_SET_SCRIPT_RUNTIME_FEATURES, PHPSciter::ALLOW_FILE_IO | PHPSciter::ALLOW_SOCKET_IO | PHPSciter::ALLOW_EVAL | PHPSciter::ALLOW_SYSINFO)
+```
+
+* **参数**
+  * **`int $option`**
+     * **功能**：设置PHPSciter的选项名称
+  * **`int $option_value`**
+     * **功能**：设置PHPSciter的选项值
+
 ```
 PHPSCITER_SMOOTH_SCROLL
 PHPSCITER_CONNECTION_TIMEOUT
