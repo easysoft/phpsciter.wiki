@@ -36,7 +36,17 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 PHPSciter::__construct();
 ```
 
+### setResourcePath
 
+设置PHPSciter的资源路径
+
+```php
+PHPSciter->setResourcePath('file://' . __DIR__ . '/res/')
+```
+
+* **参数**
+  * **`string $path`**
+     * **功能**：PHPSciter资源的加载路径
 
 
 ```
