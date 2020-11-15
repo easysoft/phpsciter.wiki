@@ -11,3 +11,6 @@ https://github.com/longyan/phpsciter/blob/master/package/windows/phpsciter.zip
 ```
 php examples/phpsciter-load-frame/index.phpt
 ```
+
+##使用deb包安装
+
