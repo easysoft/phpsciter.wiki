@@ -48,6 +48,33 @@ PHPSciter->setResourcePath('file://' . __DIR__ . '/res/')
   * **`string $path`**
      * **功能**：PHPSciter资源的加载路径
 
+### setWindowFrame
+
+设置PHPSciter的模态对话框的上、下、左、右的高度
+```php
+PHPSciter->setWindowFrame(100, 100, 100 + 500 + 1, 100 + 500 + 1)
+```
+
+* **参数**
+  * **`int $left`**
+     * **功能**：设置模态对话框左边的长度
+  * **`int $right`**
+     * **功能**：设置模态对话框右边的长度
+  * **`int $top`**
+     * **功能**：设置模态对话框上边的长度
+  * **`int $bottom`**
+     * **功能**：设置模态对话框底部的长度
+
+### setWindowTitle
+
+设置PHPSciter的模态对话框的标题
+```php
+PHPSciter->setWindowTitle("hello")
+```
+
+* **参数**
+  * **`int $title`**
+     * **功能**：设置模态对话框的标题
 
 ```
 PHPSCITER_SMOOTH_SCROLL
