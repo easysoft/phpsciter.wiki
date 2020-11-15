@@ -1,10 +1,45 @@
-## 运行demo
+# PHPSciter
 
-以windows作为例子，linux、centos和ubuntu和windows是一个道理的，下面我们开始phpsciter的案例介绍
+PHPSciter的对象,通过这个类，我们可以实现PHPSciter和sciter-sdk(https://github.com/sciter-sdk/go-sciter)之间进行交互
 
-####在PHP中的sciter关键参数介绍
+## 版本支持情况
 
-关于PHPSciter的关键常量介绍
+尽量使用php7的版本
+
+## 使用事例
+
+```php
+<?php
+
+$oSciter = new PHPSciter();
+$oSciter->setResourcePath('file://' . __DIR__ . '/res/');
+$oSciter->setWindowFrame(100, 100, 100 + 500 + 1, 100 + 500 + 1);
+$oSciter->setWindowTitle('hello');
+$oSciter->loadFile('index.php');
+
+$oSciter->setOption(PHPSciter::SCITER_SET_SCRIPT_RUNTIME_FEATURES,
+PHPSciter::ALLOW_FILE_IO | PHPSciter::ALLOW_SOCKET_IO | PHPSciter::ALLOW_EVAL |
+                               PHPSciter::ALLOW_SYSINFO);
+
+
+$oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_MAIN | PHPSciter::SW_ENABLE_DEBUG
+|PHPSciter::SW_CONTROLS);
+?>
+```
+
+### __construct()
+创建一个PHPSciter对象
+
+构造方法。
+
+```php
+PHPSciter::__construct();
+```
+
+* **参数**
+  * **`int $ipcType`**
+        * **功能**：什么也不需要传入
+
 
 ```
 PHPSCITER_SMOOTH_SCROLL
