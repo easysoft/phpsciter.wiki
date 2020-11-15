@@ -36,9 +36,7 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 PHPSciter::__construct();
 ```
 
-* **参数**
-  * **`int $ipcType`**
-        * **功能**：什么也不需要传入
+
 
 
 ```
