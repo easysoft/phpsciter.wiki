@@ -6,3 +6,5 @@ Sciter由Andrew发起。这是一位非常资深的UI专家，以邀请专家的
 跨平台：Sciter支持Windows、Linux和MacOS
 轻量级：Sciter整体的实现非常轻，只有几兆大小
 使用Html5实现：Sciter使用HTML，CSS来渲染窗口，使用TIScript做交互。表现力强，上手简单。
+
+![](https://sciter.com/wp-content/uploads/2015/10/schema1.png)
