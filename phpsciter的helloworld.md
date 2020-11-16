@@ -15,7 +15,7 @@ $oSciter->setWindowFrame(100, 100, 100 + 500 + 1, 100 + 500 + 1);
 //设置sciter的标题为hello
 $oSciter->setWindowTitle('hello');
 //设置资源目录下加载的入口文件
-$oSciter->loadFile('index.php');
+$oSciter->loadFile('helloword.php');
 
 //设置PHPSCITER的选项
 $oSciter->setOption(PHPSciter::SCITER_SET_SCRIPT_RUNTIME_FEATURES,
@@ -28,3 +28,14 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 ?>
 
 ```
+
+#### 编写helloword
+在当前目录下的res文件目录下，创建helloword.php,编写php代码helloword
+
+```php
+<?php
+echo "hello word<br/>";
+```
+
+#### 弹出展示层
+
