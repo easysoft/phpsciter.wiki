@@ -4,7 +4,7 @@ PHPSciter的对象,通过这个类，我们可以实现PHPSciter和sciter-sdk(ht
 
 ## 版本支持情况
 
-尽量使用php7的版本
+兼容php5和php7，尽量使用php7的版本
 
 ## 使用事例
 
