@@ -130,6 +130,14 @@ PHPSCITER_ALLOW_SOCKET_IO | 0x00000002
 PHPSCITER_ALLOW_EVAL | 0x00000004
 PHPSCITER_ALLOW_SYSINFO | 0x00000008
 
+### getVersion
+
+获取sciter的版本号
+
+```php
+PHPSciter->getVersion()
+```
+
 ### run
 
 运行Sciter的渲染引擎
