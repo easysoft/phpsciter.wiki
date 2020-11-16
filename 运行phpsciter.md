@@ -166,3 +166,116 @@ PHPSCITER_SW_POPUP | 该窗口被创建为最上面的窗口。
 PHPSCITER_SW_ENABLE_DEBUG | 准备此窗口检查器
 PHPSCITER_SW_OWNS_VM | 具有自己的虚拟机
 
+### defineFunction
+
+将php静态函数绑定到sciter执行引擎当中,但是我们要注意我们使用defineFunction一定要在使用PHPSciter->run之后使用，不然会被PHPSciter的垃圾回收机制回收，PHPSciter扩展在加载完成页面之后，会回收当前sciter的页面中所使用的变量，用户级别的函数和用户级别的常量
+
+```php
+PHPSciter::defineFunction($name, $callable);
+```
+
+* **参数**
+  * **`int $name`**
+     * **功能**：在sciter界面中使用的函数名字
+  * **`int $callable`**
+     * **功能**：触发的php的静态函数
+
+demo:
+
+```php
+<?php
+
+class classTest
+{
+    static public function plus($a)
+    {
+        return $a + 30;
+    }
+
+    static public function sum($a, $b, $c)
+    {
+        return $a + $b + $c;
+    }
+
+    static public function float_($float)
+    {
+        var_dump(is_float($float), $float);
+
+        return 33.44;
+    }
+
+    static public function contact($str_1, $str_2)
+    {
+        return $str_1 . '-' . $str_2;
+    }
+
+    static public function contact_chinese($str_1, $str_2)
+    {
+        return $str_1 . '-' . $str_2;
+    }
+
+    static public function response_chinese()
+    {
+        return '我是汉字，你好世界';
+    }
+
+    static public function null_($null)
+    {
+        var_dump($null == null);
+
+        return null;
+    }
+
+    static public function bool_false($false)
+    {
+        var_dump($false == false);
+
+        return false;
+    }
+
+    static public function bool_true($true)
+    {
+        var_dump($true == true);
+
+        return true;
+    }
+
+    static public function arrmap($array, $str_1, $str_2, $num_1, $num_2)
+    {
+        // var_dump(is_array($array),$array, $str_1, $str_2, $num_1, $num_2);
+        $str = self::contact($str_1, $str_2);
+        $num = self::sum($num_1, $num_2, 300);
+
+        return array(
+            $str,
+            'str'           => $str,
+            'num'           => $num,
+            'this_is_array' => array(
+                'key_1'             => 'this is string a',
+                'key_2'             => 100,
+                'this_is_array_too' => array(
+                    'key_3' => 'this is string b',
+                    'key_4' => null,
+                ),
+            ),
+            300,
+            400             => 'this is string',
+            'key_5'         => null,
+        );
+    }
+}
+
+PHPSciter::defineFunction('plus', 'classTest::plus');
+PHPSciter::defineFunction('sum', 'classTest::sum');
+PHPSciter::defineFunction('float', 'classTest::float_');
+PHPSciter::defineFunction('contact', 'classTest::contact');
+PHPSciter::defineFunction('contact_chinese', 'classTest::contact_chinese');
+PHPSciter::defineFunction('response_chinese', 'classTest::response_chinese');
+PHPSciter::defineFunction('nul', 'classTest::null_');
+PHPSciter::defineFunction('bool_true', 'classTest::bool_true');
+PHPSciter::defineFunction('bool_false', 'classTest::bool_false');
+PHPSciter::defineFunction('arrmap', 'classTest::arrmap');
+
+
+?>
+```
