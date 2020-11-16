@@ -2,7 +2,7 @@
 
 下面的教程我们将会介绍如何使用helloword
 
-#### 编写helloword的入口文件
+#### 1.编写helloword的入口文件
 
 ```php
 <?php
@@ -29,7 +29,7 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 
 ```
 
-#### 编写helloword
+#### 2.编写helloword
 在当前目录下的res文件目录下，创建helloword.php,编写php代码helloword
 
 ```php
@@ -37,7 +37,7 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 echo "hello word<br/>";
 ```
 
-#### 弹出展示层
+#### 3.弹出展示层
 
 ![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/helloword.jpg)
 
