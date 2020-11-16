@@ -39,3 +39,5 @@ echo "hello word<br/>";
 
 #### 弹出展示层
 
+![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/helloword.jpg)
+
