@@ -3,7 +3,7 @@
 
 下面的例子我们来看一下如何在sciter的按钮上绑定php函数,本事例位于examples/callback文件夹下
 
-#### 编写入口文件
+#### 1.编写入口文件
 
 ```php
 <?php
@@ -29,7 +29,7 @@ $res = $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPScit
 ?>
 ```
 
-#### 调用defineFunction在sciter按钮处绑定php函数
+#### 2.调用defineFunction在sciter按钮处绑定php函数
 
 编写callback.php，使用defineFunction把我们的php函数加入到sciter执行引擎中，从而使php执行引擎和Sciter执行引擎进行交互，但是要注意defineFunction一定要在调用PHPSciter->run之后使用，因为每次在PHPSciter加载页面完成后，都会清理PHP内核中的CG(function_table)(php在本页面中所有的用户函数)、EG(zend_constants)(php在本次sciter执行过程中所有使用的用户级别常量)、位于EG(symbol_table)中所有的变量进行回收，所以defineFunction必须要在PHPSciter->run之后调用
 
@@ -129,7 +129,7 @@ PHPSciter::defineFunction('arrmap', 'classTest::arrmap');
 ?>
 ```
 
-#### 绑定callback中定义的php函数
+#### 3.绑定callback中定义的php函数
 
 用html、css和tscript编写sciter的运行界面，并且绑定我们在php中定义的plus、sum、float、contact、contact_chinese、response_chinese、nul、bool_true、bool_false、arrmap 函数
 
@@ -298,7 +298,7 @@ $(#map_btn).on("click", function() {
 </html>
 ```
 
-#### 运行sciter界面
+#### 4.运行sciter界面
 
 点击不同的按钮，我们就可以执行我们在sciter中注册的php函数了
 
