@@ -299,3 +299,7 @@ $(#map_btn).on("click", function() {
 ```
 
 #### 运行sciter界面
+
+点击不同的按钮，我们就可以执行我们在sciter中注册的php函数了
+
+![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/callback.jpg)
