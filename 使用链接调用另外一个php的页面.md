@@ -18,3 +18,25 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 |PHPSciter::SW_CONTROLS);
 ?>
 ```
+
+#### 编写load.php用来跳转到href.php
+
+```
+<a href="href.php">This is load.php</a>
+```
+
+点击 "This is load.php" 这句话 跳转到 href.php
+
+![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/load.jpg)
+
+#### 编写href.php用来跳转回到load.php
+
+```
+<a href="load.php">This is href.php</a>
+```
+
+![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/href.jpg)
+
+#### 实现链接跳转
+
+自此我们实现了 在页面上点击 "This is load.php" 和 "<a href="load.php">This is href.php</a>" 之间的相互跳转
