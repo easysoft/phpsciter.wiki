@@ -39,4 +39,4 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 
 #### 实现链接跳转
 
-自此我们实现了 在页面上点击 "This is load.php" 和 "<a href="load.php">This is href.php</a>" 之间的相互跳转
+自此我们实现了 在页面上点击 "This is load.php" 和 "This is href.php" 之间的相互跳转
