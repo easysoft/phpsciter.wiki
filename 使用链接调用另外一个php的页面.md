@@ -2,7 +2,7 @@
 
 本事例位于examples/load-php文件夹下
 
-#### 编写入口文件
+#### 1.编写入口文件
 
 ```php
 <?php
@@ -21,7 +21,7 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 ?>
 ```
 
-#### 编写load.php用来跳转到href.php
+#### 2.编写load.php用来跳转到href.php
 
 ```
 <a href="href.php">This is load.php</a>
@@ -31,7 +31,7 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 
 ![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/load.jpg)
 
-#### 编写href.php用来跳转回到load.php
+#### 3.编写href.php用来跳转回到load.php
 
 ```
 <a href="load.php">This is href.php</a>
@@ -39,6 +39,6 @@ $oSciter->run(PHPSciter::SW_TITLEBAR | PHPSciter::SW_RESIZEABLE | PHPSciter::SW_
 
 ![](https://raw.githubusercontent.com/longyan/phpsciter/master/cover/href.jpg)
 
-#### 实现链接跳转
+#### 4.实现链接跳转
 
 自此我们实现了 在页面上点击 "This is load.php" 和 "This is href.php" 之间的相互跳转
