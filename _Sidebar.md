@@ -1,1 +1,1 @@
-# [运行PHPSciter](https://github.com/longyan/phpsciter/wiki/%E8%BF%90%E8%A1%8Cphpsciter)
+### [关于sciter](https://github.com/longyan/phpsciter/wiki)
