@@ -9,6 +9,7 @@
   * [<a href="https://github.com/longyan/phpsciter/wiki">linux安装</a>](#linux安装)
   * [<a href="https://github.com/longyan/phpsciter/wiki">macosx安装</a>](#macosx安装)
 * [运行phpsciter](#运行phpsciter)
+  * [<a href="https://github.com/longyan/phpsciter/wiki/%E8%BF%90%E8%A1%8Cphpsciter">phpsciter的Api文档</a>](#phpsciter的Api文档)
   * [<a href="https://github.com/longyan/phpsciter/wiki/phpsciter%E7%9A%84helloworld">phpsciter的helloworld</a>](#phpsciter的helloworld)
   * [<a href="https://github.com/longyan/phpsciter/wiki/sciter%E7%AA%97%E5%8F%A3%E7%9A%84%E5%8F%82%E6%95%B0%E8%AE%BE%E7%BD%AE">sciter窗口的参数设置</a>](#sciter窗口的参数设置)
   * [<a href="https://github.com/longyan/phpsciter/wiki/%E8%B0%83%E7%94%A8php%E5%87%BD%E6%95%B0%E6%9D%A5%E5%93%8D%E5%BA%94sciter%E7%AA%97%E5%8F%A3%E7%9A%84%E5%85%83%E7%B4%A0">调用php函数来响应sciter窗口的元素</a>](#调用php函数来响应sciter窗口的元素)
