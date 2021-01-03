@@ -8,6 +8,8 @@
   * [<a href="https://github.com/longyan/phpsciter/wiki/windows%E5%AE%89%E8%A3%85">windows安装</a>](#windows安装)
   * [<a href="https://github.com/longyan/phpsciter/wiki/linux%E5%AE%89%E8%A3%85">linux安装</a>](#linux安装)
   * [<a href="https://github.com/longyan/phpsciter/wiki/MacOS%E5%AE%89%E8%A3%85">macosx安装</a>](#macosx安装)
+* [开发phpsciter](#开发sciter)
+  * [<a href="https://github.com/longyan/phpsciter/wiki/window%E4%B8%8B%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97">windows开发指南</a>](#windows开发指南)
 * [运行phpsciter](#运行phpsciter)
   * [<a href="https://github.com/longyan/phpsciter/wiki/%E8%BF%90%E8%A1%8Cphpsciter">phpsciter的Api文档</a>](#phpsciter的Api文档)
   * [<a href="https://github.com/longyan/phpsciter/wiki/phpsciter%E7%9A%84helloworld">phpsciter的helloworld</a>](#phpsciter的helloworld)
